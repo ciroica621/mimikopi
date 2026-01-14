@@ -1,0 +1,139 @@
+
+> mimikopi@0.1.0 dev
+> next dev --turbopack
+
+ ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /home/monda/package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * /home/monda/pf/mimikopi/frontend/package-lock.json
+   * /home/monda/pf/mimikopi/package-lock.json
+
+   ▲ Next.js 15.5.2 (Turbopack)
+   - Local:        http://localhost:3000
+   - Network:      http://10.255.255.254:3000
+
+ ✓ Starting...
+ ✓ Ready in 883ms
+ ○ Compiling / ...
+ ✓ Compiled / in 2.8s
+ ⨯ ./pf/mimikopi/frontend/src/app/page.tsx:2:19
+Ecmascript file had an error
+[0m [90m 1 |[39m [36mimport[39m [33mImage[39m [36mfrom[39m [32m"next/image"[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m {useState[33m,[39m useEffect} [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                   [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 3 |[39m
+ [90m 4 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mHome[39m() {
+ [90m 5 |[39m[0m
+
+You're importing a component that needs `useEffect`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+
+
+
+
+
+./pf/mimikopi/frontend/src/app/page.tsx:2:9
+Ecmascript file had an error
+[0m [90m 1 |[39m [36mimport[39m [33mImage[39m [36mfrom[39m [32m"next/image"[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m {useState[33m,[39m useEffect} [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m         [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 3 |[39m
+ [90m 4 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mHome[39m() {
+ [90m 5 |[39m[0m
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+
+
+
+
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 1341ms
+ GET / 500 in 4318ms
+ ✓ Compiled in 211ms
+ ✓ Compiled / in 83ms
+ GET / 200 in 709ms
+ ✓ Compiled /favicon.ico in 370ms
+ GET /favicon.ico?favicon.0b3bf435.ico 200 in 679ms
+ GET / 200 in 168ms
+ ✓ Compiled in 199ms
+ GET / 200 in 216ms
+ ✓ Compiled /_not-found/page in 272ms
+ GET /api 404 in 378ms
+ ✓ Compiled in 202ms
+ GET / 200 in 221ms
+ GET /api 404 in 108ms
+ ✓ Compiled in 228ms
+ ✓ Compiled in 199ms
+ 
+ GET / 200 in 263ms
+ GET /api 404 in 95ms
+ 
+ GET / 200 in 249ms
+ GET /api 404 in 184ms
+ 
+ GET / 200 in 176ms
+ GET /api 404 in 157ms
+ ✓ Compiled in 184ms
+ GET /api 404 in 233ms
+ 
+a
+ GET / 200 in 307ms
+ GET /api 404 in 143ms
+ 
+a
+ GET / 200 in 146ms
+ GET /api 404 in 100ms
+ 
+a
+ GET / 200 in 142ms
+ GET /api 404 in 134ms
+ 
+a
+ GET / 200 in 159ms
+ GET /api 404 in 158ms
+ 
+a
+ GET / 200 in 178ms
+ GET /api 404 in 156ms
+ 
+a
+ GET / 200 in 145ms
+ GET /api 404 in 145ms
+ 
+a
+ GET / 200 in 146ms
+ GET /api 404 in 141ms
+ ✓ Compiled in 184ms
+ GET /api 404 in 267ms
+ 
+a
+ GET / 200 in 842ms
+ GET /api 404 in 205ms
+ ✓ Compiled in 176ms
+ 
+ GET / 200 in 371ms
+ GET /api 404 in 137ms
+ 
+ GET / 200 in 176ms
+ GET /api 404 in 135ms
+ 
+ GET / 200 in 154ms
+ GET /api 404 in 194ms
+ 
+ GET / 200 in 124ms
+ GET /api 404 in 164ms
+ 
+ GET / 200 in 155ms
+ GET /api 404 in 144ms
+ 
+ GET / 200 in 166ms
+ GET /api 404 in 142ms
+ 
+ GET / 200 in 173ms
+ GET /api 404 in 149ms
+[?25h
